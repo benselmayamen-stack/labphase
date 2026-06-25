@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boutique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">UrbanStore</div>
+
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="boutique.html">Boutique</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="panier.html">Panier</a></li>
+  </ul>
+
+  <div class="cart">🛒 <span id="total">0</span> €</div>
+</nav>
+
+<header class="hero">
+  <h1>Boutique</h1>
+</header>
+
+<section class="grid">
+
+  <!-- SNEAKERS -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80">
+    <h3>Sneakers Air</h3>
+    <p>120 €</p>
+
+    <button onclick="addToCart('Sneakers Air',120)">Ajouter</button>
+    <button class="like-btn" data-name="Sneakers Air" onclick="toggleLike('Sneakers Air')">🤍</button>
+  </div>
+
+  <!-- RUNNING -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=80">
+    <h3>Running Shoes</h3>
+    <p>90 €</p>
+
+    <button onclick="addToCart('Running Shoes',90)">Ajouter</button>
+    <button class="like-btn" data-name="Running Shoes" onclick="toggleLike('Running Shoes')">🤍</button>
+  </div>
+
+  <!-- HOODIE -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80">
+    <h3>Hoodie Street</h3>
+    <p>60 €</p>
+
+    <button onclick="addToCart('Hoodie Street',60)">Ajouter</button>
+    <button class="like-btn" data-name="Hoodie Street" onclick="toggleLike('Hoodie Street')">🤍</button>
+  </div>
+
+  <!-- T-SHIRT -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80">
+    <h3>T-Shirt</h3>
+    <p>35 €</p>
+
+    <button onclick="addToCart('T-Shirt',35)">Ajouter</button>
+    <button class="like-btn" data-name="T-Shirt" onclick="toggleLike('T-Shirt')">🤍</button>
+  </div>
+
+  <!-- WATCH -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80">
+    <h3>Watch</h3>
+    <p>150 €</p>
+
+    <button onclick="addToCart('Watch',150)">Ajouter</button>
+    <button class="like-btn" data-name="Watch" onclick="toggleLike('Watch')">🤍</button>
+  </div>
+
+  <!-- BACKPACK -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80">
+    <h3>Backpack</h3>
+    <p>80 €</p>
+
+    <button onclick="addToCart('Backpack',80)">Ajouter</button>
+    <button class="like-btn" data-name="Backpack" onclick="toggleLike('Backpack')">🤍</button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

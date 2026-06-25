@@ -1,0 +1,177 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  font-size:22px;
+  color:#38bdf8;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.logo:hover{
+  transform:rotate(-3deg) scale(1.1);
+  color:#22c55e;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#38bdf8;
+  letter-spacing:1px;
+}
+
+/* ===== PANIER ===== */
+.cart{
+  background:#22c55e;
+  padding:8px 15px;
+  border-radius:20px;
+  font-weight:bold;
+}
+
+/* ===== HERO ===== */
+.hero{
+  text-align:center;
+  padding:70px 20px;
+  animation:fadeIn 0.8s ease;
+}
+
+/* ===== GRID ===== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+/* ===== CARD ===== */
+.card{
+  background:rgba(255,255,255,0.05);
+  border-radius:12px;
+  padding:15px;
+  text-align:center;
+  transition:0.4s ease;
+  animation:fadeIn 0.8s ease;
+}
+
+.card:hover{
+  transform:translateY(-12px) scale(1.05);
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+  transition:0.4s;
+}
+
+.card:hover img{
+  transform:scale(1.1);
+}
+
+/* ===== BUTTON ===== */
+button{
+  margin-top:10px;
+  padding:10px;
+  border:none;
+  background:#38bdf8;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  border-radius:6px;
+  transition:0.3s;
+  position:relative;
+  overflow:hidden;
+}
+
+button:hover{
+  transform:scale(1.08);
+  background:#0ea5e9;
+}
+
+/* click wave */
+button:active::after{
+  content:"";
+  position:absolute;
+  width:200px;
+  height:200px;
+  background:rgba(255,255,255,0.4);
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  animation:wave 0.5s;
+}
+
+/* ===== PANIER ITEM ===== */
+.cart-item{
+  background:#1e293b;
+  margin:10px;
+  padding:10px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.cart-item:hover{
+  transform:scale(1.05);
+  background:#0f172a;
+}
+
+/* ===== CONTACT ===== */
+.contact{
+  text-align:center;
+  padding:40px;
+}
+
+input,textarea{
+  width:80%;
+  padding:10px;
+  margin:10px;
+  border-radius:5px;
+  border:none;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes wave{
+  from{transform:translate(-50%,-50%) scale(0); opacity:1;}
+  to{transform:translate(-50%,-50%) scale(2); opacity:0;}
+}
